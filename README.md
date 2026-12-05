@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Akash Boragannavar — Portfolio
 
 Personal portfolio website built with [Astro](https://astro.build) 4 + Tailwind CSS 3, based on [zougari47/portfolio-template](https://github.com/zougari47/portfolio-template).
@@ -27,3 +28,6 @@ The contact form uses [Web3Forms](https://web3forms.com). Get a free access key 
 ## Deploy
 
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the site and deploys it to GitHub Pages. Before deploying, update `site` and `base` in `astro.config.mjs` with your GitHub username and repository name.
+=======
+# portfolio-ak
+>>>>>>> e2cb913a317b46036058c74789700c4a8552f127
