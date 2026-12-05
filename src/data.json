@@ -1,63 +1,56 @@
 {
   "metaData": {
-    "title": "Full Stack Developer",
-    "description": "I am fullstack dev that build fast website. based in ...",
-    "keywords": ["fullstack", "javascript", "devops", "london dev"]
+    "title": "Web Developer",
+    "description": "Entry-level web developer from Belagavi, Karnataka, building full-stack web apps with Python (Flask), MySQL, REST APIs and accessible, responsive front ends.",
+    "keywords": ["web developer", "python", "flask", "mysql", "javascript", "html", "css", "accessibility", "belagavi"]
   },
-  "fullName": "Alex Johnson",
-  "rotatingWords": ["Mobile Application", "Web Development", "DevOps AWS"],
+  "fullName": "Akash Boragannavar",
+  "rotatingWords": ["Web Development", "Python and Flask", "Accessible Web Apps"],
   "aboutMe": [
-    "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas quod magni enim facilis porro, repellat soluta distinctio deserunt veritatis nam molestiae eius nostrum natus dolor? Voluptates in iusto aspernatur illum",
-    "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas quod magni enim facilis porro.",
-    " Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptas quod magni enim facilis porro, repellat soluta distinctio deserunt veritatis nam molestiae eius nostrum natus dolor? Voluptates in iusto aspernatur illum."
+    "I'm a Computer Science and Business Systems student (BE, 2027, CGPA 8.0) at S. G. Balekundri Institute of Technology, Belagavi. I build full-stack web applications with Python (Flask), REST APIs, MySQL, HTML5, CSS3 and JavaScript.",
+    "I've built three database-driven projects: AgroSmart (crop and fertilizer recommendations), a Smart Curriculum Activity and Attendance App, and Learning Hub, an accessible learning platform for students with dyslexia.",
+    "I'm strong at logical thinking and problem-solving, I've taken part in Smart India Hackathon and HackFest, and I'm currently learning ReactJS, NodeJS, Docker and Git workflows. I'm looking for an entry-level role in a development team."
   ],
   "skills": [
-    "javascript",
-    "jest",
-    "elixir",
-    "kali",
-    "go",
-    "rust",
-    "cs",
-    "hugo",
-    "postgresql",
-    "flutter",
-    "jenkins",
-    "python"
+    "html",
+    "css",
+    "js",
+    "python",
+    "flask",
+    "php",
+    "java",
+    "mysql",
+    "git",
+    "react",
+    "nodejs",
+    "docker"
   ],
   "projects": [
     {
-      "imageSrc": "https://res.cloudinary.com/dz209s6jk/image/upload/f_auto,q_auto,w_700/Challenges/qd1p2yaogl41ymtozppc.jpg",
-      "title": "Connect Four game",
-      "codeSrc": "https://github.com/zougari47/portfolio-template",
-      "liveDemoURL": "https://github.com/zougari47/portfolio-template"
+      "imageSrc": "agrosmart.jpg",
+      "title": "AgroSmart",
+      "codeSrc": "TODO",
+      "liveDemoURL": ""
     },
     {
-      "imageSrc": "https://res.cloudinary.com/dz209s6jk/image/upload/f_auto,q_auto,w_700/Challenges/zurpxclpp6gavavnw6d2.jpg",
-      "title": "Entertainment web app",
-      "codeSrc": "https://github.com/zougari47/portfolio-template",
-      "liveDemoURL": "https://github.com/zougari47/portfolio-template"
+      "imageSrc": "attendance.png",
+      "title": "Smart Curriculum Activity & Attendance App",
+      "codeSrc": "TODO",
+      "liveDemoURL": ""
     },
     {
-      "imageSrc": "https://res.cloudinary.com/dz209s6jk/image/upload/f_auto,q_auto,w_700/Challenges/mubyltw6vmbmndvlymzn.jpg",
-      "title": "Meet landing page",
-      "codeSrc": "https://github.com/zougari47/portfolio-template",
-      "liveDemoURL": "https://github.com/zougari47/portfolio-template"
-    },
-    {
-      "imageSrc": "https://res.cloudinary.com/dz209s6jk/image/upload/f_auto,q_auto,w_700/Challenges/lowozx0v3khn1hyggkqy.jpg",
-      "title": "Devjobs web app",
-      "codeSrc": "https://github.com/zougari47/portfolio-template",
-      "liveDemoURL": "https://github.com/zougari47/portfolio-template"
+      "imageSrc": "learning-hub.png",
+      "title": "Learning Hub",
+      "codeSrc": "TODO",
+      "liveDemoURL": ""
     }
   ],
   "contact": {
-    "email": "alex@johnson.dev",
-    "location": "UK, London",
+    "email": "bakash0781@gmail.com",
+    "location": "Belagavi, Karnataka, India",
     "social": {
-      "linkedin": "https://linkedin.com/in/yourUsername",
-      "github": "https://github.com/yourUsername",
-      "insta": "https://www.instagram.com/yourUsername"
+      "linkedin": "https://linkedin.com/in/akash-boragannavar",
+      "github": "https://github.com/TODO-my-username"
     }
   }
 }

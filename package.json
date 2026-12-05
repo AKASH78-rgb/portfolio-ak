@@ -1,7 +1,7 @@
 {
-  "name": "portfolio-template",
-  "description": "Deploy your portfolio in 5 minutes ⚡ Built with Astro 🚀 and TailwindCSS ✨ Achieve a perfect Lighthouse score 💯 ",
-  "author": "Ahmed Zougari <contact@ahmedz.dev> (http://ahmedz.dev)",
+  "name": "akash-portfolio",
+  "description": "Personal portfolio of Akash Boragannavar, an entry-level web developer.",
+  "author": "Akash Boragannavar <bakash0781@gmail.com>",
   "type": "module",
   "version": "3.0.0",
   "scripts": {

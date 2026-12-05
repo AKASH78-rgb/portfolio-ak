@@ -1,6 +1,15 @@
 ---
 import { projects } from '@/data.json'
 import { Image } from 'astro:assets'
+import type { ImageMetadata } from 'astro'
+
+const projectImages = import.meta.glob('/src/assets/projects/*.{png,jpg,webp}', {
+  eager: true,
+  import: 'default',
+}) as Record<string, ImageMetadata>
+
+const getProjectImage = (imageSrc: string) =>
+  projectImages[`/src/assets/projects/${imageSrc}`]
 ---
 
 <section class='min-h-[600px]' id='projects'>
@@ -11,7 +20,7 @@ import { Image } from 'astro:assets'
       projects.map(project => (
         <li class='group relative overflow-hidden rounded'>
           <Image
-            src={project.imageSrc}
+            src={getProjectImage(project.imageSrc)}
             alt={project.title}
             class='h-auto w-full'
             width={600}
@@ -43,8 +52,8 @@ import { Image } from 'astro:assets'
                     stroke-linejoin='round'
                     class='size-8'
                     aria-hidden='true'>
-                    <path d='M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z' />
-                    <circle cx='12' cy='12' r='3' />
+                    <polyline points='16 18 22 12 16 6' />
+                    <polyline points='8 6 2 12 8 18' />
                   </svg>
                 </a>
               )}
